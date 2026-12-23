@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Faisal Decoration offers birthday, baby shower, anniversary and home decoration services across Hyderabad.">
+<title>Faisal Decoration | Premium Event Decor in Hyderabad</title>
+<style>
+:root{--ink:#17151c;--muted:#77727d;--gold:#d9ad62;--cream:#fffaf2;--pink:#f6e5e6;--line:#eee7dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:22px;font-weight:bold;letter-spacing:.3px}.brand span{color:#b9873f}
+nav{display:flex;gap:24px;font-size:14px;color:#4c4650}nav a:hover{color:#ad7b37}.navbtn,.btn{display:inline-block;background:var(--ink);color:white;padding:13px 20px;border-radius:30px;font-weight:700;font-size:13px;border:0;cursor:pointer}.hero{background:linear-gradient(110deg,#17151c 0%,#29202b 58%,#503a40 100%);color:#fff;padding:78px 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}.eyebrow{color:#edc985;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:bold}.hero h1{font:clamp(42px,6vw,70px)/1.04 Georgia,serif;margin:18px 0}.hero h1 em{color:#edc985;font-style:normal}.hero p{color:#e3dce0;line-height:1.8;max-width:510px}.hero .btn{background:var(--gold);color:#211b20;margin-top:15px}.hero-photo{height:440px;border-radius:180px 180px 24px 24px;background:linear-gradient(0deg,#0003,#0000),url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:0 25px 70px #0005;border:5px solid #ffffff20}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:36px}.kicker{color:#ae7d3d;font-size:11px;font-weight:bold;letter-spacing:2.5px;text-transform:uppercase}.section-head h2{font:clamp(30px,4vw,42px) Georgia,serif;margin:10px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 16px 35px #241b160f}.service img{width:100%;height:215px;object-fit:cover;display:block}.service div{padding:20px}.service h3{font:22px Georgia,serif;margin:0 0 8px}.service p{color:var(--muted);font-size:13px;line-height:1.6;margin:0}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-photo{height:390px;border-radius:18px;background:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1100&q=85') center/cover}.about h2{font:clamp(30px,4vw,42px) Georgia,serif;margin:12px 0}.about p{color:var(--muted);line-height:1.8}.ticks{padding:0;list-style:none;line-height:2.2}.ticks li:before{content:'✦';color:#b9873f;margin-right:10px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery img{width:100%;height:210px;object-fit:cover;border-radius:14px}
+.areas{background:#201b22;color:white;text-align:center}.areas h2{font:38px Georgia,serif}.areas p{color:#d7cfd5}.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:25px}.chip{border:1px solid #ffffff35;border-radius:25px;padding:10px 16px;font-size:13px;color:#f6e8d3}
+.booking{background:linear-gradient(135deg,#fff9f0,#f8e9e9)}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:start}.booking h2{font:40px Georgia,serif;margin:10px 0}.booking p{color:var(--muted);line-height:1.7}.form{background:white;padding:28px;border-radius:20px;box-shadow:0 15px 45px #30201a0c;display:grid;grid-template-columns:1fr 1fr;gap:14px}.form label{font-size:12px;font-weight:bold;color:#514b52}.form input,.form select,.form textarea{width:100%;margin-top:7px;padding:13px;border:1px solid #e7dfe0;border-radius:10px;font:14px Arial;background:#fff}.form .full{grid-column:1/-1}.form button{grid-column:1/-1;background:#23864b;color:white;padding:15px;border:0;border-radius:10px;font-weight:bold;font-size:14px;cursor:pointer}
+footer{background:#17151c;color:white;padding:35px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot p{color:#c4bbc2;font-size:12px}.float{position:fixed;right:18px;bottom:18px;background:#20b965;color:white;border-radius:50px;padding:15px 20px;font-weight:bold;box-shadow:0 8px 25px #0003;z-index:20}
+@media(max-width:760px){nav{display:none}.hero{padding:55px 0}.hero-grid,.about-grid,.booking-grid{grid-template-columns:1fr}.hero-photo{height:310px;order:-1}.services{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:155px}.form{grid-template-columns:1fr}.form .full,.form button{grid-column:1}.foot{display:block;text-align:center}}
+@media(max-width:430px){.services{grid-template-columns:1fr}.service img{height:220px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">FAISAL <span>DECORATION</span></a><nav><a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#areas">Areas</a><a href="#booking">Book Now</a></nav><a class="navbtn" href="#booking">Get a Quote</a></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Make every moment memorable</div><h1>Beautiful spaces.<br><em>Beautiful memories.</em></h1><p>Premium birthday, baby shower, anniversary and home decoration services across Hyderabad. Tell us about your celebration and let's make it special.</p><a class="btn" href="#booking">BOOK YOUR DECORATION →</a></div><div class="hero-photo" role="img" aria-label="Celebration decoration"></div></div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="kicker">What we create</div><h2>Our Decoration Services</h2><p>Thoughtful setups for your happiest occasions.</p></div><div class="services">
+<article class="service"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Birthday party decor"><div><h3>Birthday Decoration</h3><p>Balloon backdrops and celebration setups for kids and adults.</p></div></article>
+<article class="service"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Celebration event decor"><div><h3>Baby Shower</h3><p>Lovely themed decorations to celebrate a new beginning.</p></div></article>
+<article class="service"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Anniversary event decor"><div><h3>Anniversary & Room Decor</h3><p>Warm, elegant decoration for special moments at home.</p></div></article>
+</div></div></section>
+<section class="about"><div class="wrap about-grid"><div class="about-photo" role="img" aria-label="Event table decoration"></div><div><div class="kicker">About us</div><h2>We bring your celebration to life.</h2><p>Faisal Decoration helps make your special days more memorable with creative decoration ideas and friendly service in Hyderabad.</p><ul class="ticks"><li>Personalised decoration themes</li><li>Home and event venue setups</li><li>Booking support on WhatsApp</li><li>Service across selected Hyderabad areas</li></ul></div></div></section>
+<section id="gallery"><div class="wrap"><div class="section-head"><div class="kicker">A little inspiration</div><h2>Decoration Gallery</h2><p>Replace these sample photos with pictures of your own completed work.</p></div><div class="gallery">
+<img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80" alt="Party table decor"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80" alt="Event celebration"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Event setup"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0adc?auto=format&fit=crop&w=600&q=80" alt="Celebration decor">
+</div></div></section>
+<section class="areas" id="areas"><div class="wrap"><div class="kicker">Where we work</div><h2>Hyderabad Service Areas</h2><p>Ask us about availability and travel charges for your location.</p><div class="chips"><span class="chip">Gachibowli</span><span class="chip">Madhapur</span><span class="chip">HITEC City</span><span class="chip">Kondapur</span><span class="chip">Kukatpally</span><span class="chip">Miyapur</span><span class="chip">Tolichowki</span><span class="chip">Mehdipatnam</span><span class="chip">Secunderabad</span><span class="chip">Uppal</span><span class="chip">LB Nagar</span><span class="chip">Dilsukhnagar</span></div></div></section>
+<section class="booking" id="booking"><div class="wrap booking-grid"><div><div class="kicker">Let's plan your event</div><h2>Book your decoration</h2><p>Share a few details. The booking form will prepare a WhatsApp message for you to send to Faisal Decoration.</p><p><strong>Business:</strong> Faisal Decoration<br><strong>Location:</strong> Charminar, Hyderabad, Telangana<br><strong>Business WhatsApp / Call:</strong> <a href="tel:+918756076784">+91 87560 76784</a><br><a href="https://wa.me/918756076784" target="_blank" rel="noopener">Chat with us on WhatsApp</a></p></div>
+<form class="form" id="orderForm">
+<label>Your name<input name="name" required placeholder="Enter your name"></label>
+<label>Mobile number<input name="phone" required inputmode="tel" placeholder="Your contact number"></label>
+<label>Decoration type<select name="type" required><option value="">Select service</option><option>Birthday Decoration</option><option>Baby Shower</option><option>Anniversary</option><option>Room Decoration</option><option>Other Event</option></select></label>
+<label>Event date<input name="date" type="date" required></label>
+<label class="full">Area / location in Hyderabad<input name="area" required placeholder="e.g. Kondapur"></label>
+<label class="full">Budget or details<textarea name="details" rows="3" placeholder="Tell us your budget, theme or requirements"></textarea></label>
+<button type="submit">SEND BOOKING ENQUIRY ON WHATSAPP</button>
+</form></div></section>
+</main>
+<footer><div class="wrap foot"><div class="brand">FAISAL <span>DECORATION</span></div><p>Premium Decoration Services · Hyderabad, Telangana<br>© <span id="year"></span> Faisal Decoration. All rights reserved.</p></div></footer>
+<a class="float" href="https://wa.me/918756076784" target="_blank" rel="noopener" aria-label="Chat with Faisal Decoration on WhatsApp">WhatsApp Booking</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const f=new FormData(this);
+ // Replace 91XXXXXXXXXX with the business WhatsApp number, including country code and without +.
+ const businessWhatsApp='918756076784';
+ const msg=`Faisal Decoration - New Booking Enquiry%0AName: ${encodeURIComponent(f.get('name'))}%0ACustomer phone: ${encodeURIComponent(f.get('phone'))}%0AService: ${encodeURIComponent(f.get('type'))}%0AEvent date: ${encodeURIComponent(f.get('date'))}%0AArea: ${encodeURIComponent(f.get('area'))}%0ADetails: ${encodeURIComponent(f.get('details'))}`;
+ window.open(`https://wa.me/${businessWhatsApp}?text=${msg}`,'_blank');
+});
+</script>
+</body></html>
